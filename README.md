@@ -1,6 +1,6 @@
 # Dry Bean Classification: Classic ML vs Deep Learning
 
-**Project Authors:**
+**Group Members:**
 
 - Muhammad Fahad (2022 EE 283)
 - Ahmad Mukarram (2022 EE 303)
